@@ -1,0 +1,96 @@
+1.Swapping two numbers:
+
+
+import java.util.Scanner;
+class Main{
+    public static void main(String[] args){
+        Scanner sc= new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        int c=sc.nextInt();
+        System.out.println("Before Swapping A="+a+",B"+b+",C="+c);
+        a=a+b+c;
+        b=a-(b+c);
+        c=a-(b+c);
+        a=a-(b+c);
+        System.out.println("After Swapping A="+a+",B="+b+",C="+c);
+    }
+}
+
+2. Reverse the number:
+
+import java.util.Scanner;
+class Reverse{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        System.out.print(n%10);
+        n=n/10;
+        System.out.print(n%10);
+        n=n/10;
+        System.out.print(n%10);
+        n=n/10;
+        System.out.print(n%10);
+        n=n/10;
+    }
+}
+
+
+3.Increment Decrement
+
+import java.util.Scanner;
+class IncrementDecrement{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int b;
+        System.out.println("a is :"+a);
+        b=a++;
+        System.out.println("a is :"+a);
+        System.out.println("b is :"+b);
+        b=++a;
+        System.out.println("a is :"+a);
+        System.out.println("b is :"+b);
+        b=a--;
+        System.out.println("a is :"+a);
+        System.out.println("b is :"+b);
+        b=--a;
+        System.out.println("a is :"+a);
+        System.out.println("b is :"+b);
+    }
+}
+
+
+4.Area of circle
+
+import java.util.Scanner;
+class Area{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter Radius:");
+        int r=sc.nextInt();
+        float pi=3.144f;
+        float area=pi*r*r;
+        System.out.println("Area is:"+area);
+    }
+}
+
+5.Bitwise Operator
+
+
+import java.util.Scanner;
+class Bitwise{
+    public static void main(String[] args){
+        int a=60;
+        int b=13;
+        int c;
+        c=a&b;
+        System.out.println("Ans is: "+c);
+        c=a|b;
+        System.out.println("Ans is: "+c);
+        c=a^b;
+        System.out.println("Ans is: "+c);
+        c=~a;
+        System.out.println("Ans is: "+c);
+    }
+}
